@@ -12,9 +12,13 @@ See the details on all of the MRIs [here](https://github.com/MorpheusAIs/Docs/bl
 
 ## MRC 93: Compute Subnet Protocol & Provider Standards
 - Status: **Under Discussion**
-- Github: https://github.com/DRM3Labs/MOR-MRC/blob/main/MRC93-PLACEHOLDER.md
+- Github: https://github.com/MorpheusAIs/MRC/blob/main/MRC93.md
 - Author: Robert Christian, DRM3 Labs
 - Summary: Minimum standards for protocol documentation, contract deployment transparency, provider response contracts, provider accountability, and governance.  Based on findings from building an independent Rust consumer node (Pistachio) against the live Morpheus network.
+
+## MRC 91: Dynamic Claim Difficulty Mechanism for Inference Providers & Beyond
+- Status: **Under Discussion** https://discord.com/channels/1151741790408429580/1554172042171912282
+- Github: https://github.com/MorpheusAIs/MRC/blob/main/MRC91.md
 
 ## MRC 90: List of Morpheus AI / Agent Integrations
 - Status: **Under Discussion** https://discord.com/channels/1151741790408429580/1426221152711217293
